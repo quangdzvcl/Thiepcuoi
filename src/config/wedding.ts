@@ -1,7 +1,8 @@
 // Thông tin gia đình, giờ tiệc, bản đồ và QR mừng cưới đã được cập nhật.
 export const wedding = {
   groom: 'Xuân Quang', bride: 'Võ Hồng', initials: 'Q & H',
-  date: '2026-12-06T11:00:00+07:00', dateLabel: '06 & 12.12.2026',
+  date: '2026-12-12T10:00:00+07:00', dateLabel: '06 & 12.12.2026',
+  countdownEvent: 'groom',
   location: 'Đắk Lắk · Nghệ An',
   family: {
     groom: { father: 'Nguyễn Xuân Bốn', mother: 'Hồ Thị Vân', address: 'Xóm Liên Trì, xã Vân Tụ, tỉnh Nghệ An', province: 'Nghệ An', portrait: '/images/wedding-3369-retouched.webp' },
@@ -18,8 +19,8 @@ export const wedding = {
   closingMessage: 'Sự hiện diện của Quý khách là niềm vinh hạnh của gia đình chúng tôi.',
   // Thời lượng lưu lịch mặc định 1 giờ; chưa phải giờ kết thúc tiệc được xác nhận.
   events: [
-    { title: 'Tiệc Cưới Nhà Gái', subtitle: 'NHÀ GÁI', venue: 'Tư gia nhà gái', address: 'Thôn 10, xã Ea Nuôl, tỉnh Đắk Lắk', start: '2026-12-06T11:00:00+07:00', end: '2026-12-06T12:00:00+07:00', time: '11:00', day: 'Chủ Nhật, 06 tháng 12 năm 2026', lunarDay: 'Nhằm ngày 28 tháng 10 âm lịch', maps: 'https://maps.app.goo.gl/juzR4XVoHfzR9Q9k7' },
-    { title: 'Tiệc Cưới Nhà Trai', subtitle: 'NHÀ TRAI', venue: 'Tư gia nhà trai', address: 'Xóm Liên Trì, xã Vân Tụ, tỉnh Nghệ An', start: '2026-12-12T10:00:00+07:00', end: '2026-12-12T11:00:00+07:00', time: '10:00', day: 'Thứ Bảy, 12 tháng 12 năm 2026', lunarDay: 'Nhằm ngày 04 tháng 11 âm lịch', maps: 'https://maps.app.goo.gl/SMQPyTSNSGCWrX3v8' },
+    { id: 'bride', title: 'Tiệc Cưới Nhà Gái', subtitle: 'NHÀ GÁI', venue: 'Tư gia nhà gái', address: 'Thôn 10, xã Ea Nuôl, tỉnh Đắk Lắk', start: '2026-12-06T11:00:00+07:00', end: '2026-12-06T12:00:00+07:00', time: '11:00', day: 'Chủ Nhật, 06 tháng 12 năm 2026', lunarDay: 'Nhằm ngày 28 tháng 10 âm lịch', maps: 'https://maps.app.goo.gl/juzR4XVoHfzR9Q9k7' },
+    { id: 'groom', title: 'Tiệc Cưới Nhà Trai', subtitle: 'NHÀ TRAI', venue: 'Tư gia nhà trai', address: 'Xóm Liên Trì, xã Vân Tụ, tỉnh Nghệ An', start: '2026-12-12T10:00:00+07:00', end: '2026-12-12T11:00:00+07:00', time: '10:00', day: 'Thứ Bảy, 12 tháng 12 năm 2026', lunarDay: 'Nhằm ngày 04 tháng 11 âm lịch', maps: 'https://maps.app.goo.gl/SMQPyTSNSGCWrX3v8' },
   ],
   gallery: [
     { src: '/images/wedding-2505-retouched.webp', alt: 'Xuân Quang trong vest trắng và Võ Hồng cùng nhìn về phía trước', wide: false, full: false },
